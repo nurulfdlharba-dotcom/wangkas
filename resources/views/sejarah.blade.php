@@ -1,92 +1,84 @@
 <x-layouts.homepage title="Sejarah Sekolah">
 
     <style>
-        .history-card, .visi-misi-card {
-            border-radius: 16px;
-            padding: 25px;
-            background: white;
-            transition: all 0.3s ease;
+        .history-card,
+        .visi-misi-card {
+            border-radius: 18px;
+            padding: 26px;
+            background: #ffffff;
+            border: none;
+            transition: all .25s ease;
         }
 
         .history-card:hover,
         .visi-misi-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
         }
 
-        .history-title, .visi-misi-title {
+        .history-title,
+        .visi-misi-title {
             font-weight: 700;
-            font-size: 1.7rem;
         }
 
-        .history-text, .visi-misi-text {
+        .history-text {
             text-align: justify;
-            line-height: 1.7;
-            font-size: 1.05rem;
+            font-size: 0.97rem;
         }
 
-        ul.misi-list li {
-            margin-bottom: 8px;
-            line-height: 1.7;
+        .visi-misi-list li {
+            margin-bottom: .4rem;
         }
     </style>
 
     <div class="container py-5">
-        {{-- Card Sejarah --}}
-        <div class="row justify-content-center mb-3">
-            <div class="col-lg-10">
-                <div class="card shadow history-card">
 
-                    <h2 class="history-title mb-4 text-center">
-                        Sejarah SMA Negeri 9 Kota Bogor
+        {{-- Sejarah --}}
+        <div class="row justify-content-center mb-4">
+            <div class="col-lg-10">
+                <div class="card history-card shadow">
+                    <h2 class="history-title mb-3 text-center">
+                        Sejarah SMA Sejahtera 1 Depok
                     </h2>
 
                     <p class="history-text">
-                        Bangunan SMAN 9 Bogor memiliki sejarah panjang yang dimulai sejak era kolonial Belanda,
-                        di mana gedung tersebut awalnya dikenal sebagai <strong>Kartini School</strong> atau
-                        <strong>Sekolah Kartini</strong>, yang didirikan secara resmi pada tanggal <strong>2 Mei 1915</strong>.
-                        Pada zamannya, sekolah ini merupakan institusi pendidikan eksklusif yang ditujukan khusus
-                        bagi anak perempuan pribumi dari kalangan berada.
+                       SMA Sejahtera 1 Depok adalah sekolah menengah atas swasta yang berdiri sejak <strong>tahun 1981. </strong>
+                       Pada awal pendiriannya, kegiatan belajar mengajar masih menumpang di <strong>SMA Negeri 1 Depok</strong> hingga 
+                       tahun 1984, sebelum akhirnya menempati gedung milik sendiri pada <strong>tahun 1985</strong> di Jalan Anyelir Raya No. 68, 
+                       Kota Depok, Jawa Barat. Sekolah ini berdiri di atas lahan seluas 2.953 m² dengan sertifikat hak milik dan 
+                       dikelilingi pagar sepanjang 250 meter. Fasilitas bangunan terdiri dari gedung tiga lantai seluas 2.041 m² 
+                       serta gedung tiga lantai tambahan seluas 405 m². Saat ini, SMA Sejahtera 1 Depok menampung <strong>1.008 siswa</strong> yang 
+                       terbagi ke dalam 30 kelas, dengan komitmen untuk terus menyediakan lingkungan belajar yang nyaman dan berkualitas.
                     </p>
-
-                    <p class="history-text mt-3">
-                        Setelah melalui perjalanan sejarah panjang dan perubahan fungsi bangunan pasca kemerdekaan,
-                        <strong>SMAN 9 Bogor resmi didirikan pada Mei 2001</strong> sebagai filial dari SMAN 6 Bogor.
-                        Kini sekolah ini telah menjadi institusi mandiri yang berfokus pada pendidikan karakter,
-                        prestasi akademik dan non-akademik, serta kesiapan menghadapi tantangan global.
-                    </p>
-
                 </div>
             </div>
         </div>
 
-        {{-- Card Visi & Misi --}}
+        {{-- Visi & Misi --}}
         <div class="row justify-content-center g-4">
 
-            {{-- Card Visi --}}
+            {{-- Visi --}}
             <div class="col-lg-5">
-                <div class="card shadow visi-misi-card h-100">
-                    <h2 class="visi-misi-title mb-3 text-center">Visi SMAN 9 Bogor</h2>
-
-                    <p class="visi-misi-text">
-                        Visi sekolah ini diwujudkan melalui berbagai misi yang mengarah pada pembentukan generasi yang:
-                        <strong>bertakwa, cerdas, berkarakter, menguasai IPTEK, berwawasan lingkungan,</strong>
-                        dan memiliki <strong>daya saing global</strong>.
+                <div class="card visi-misi-card shadow h-100">
+                    <h2 class="visi-misi-title mb-3 text-center">Visi SMA Sejahtera 1 Depok</h2>
+                    <p class="history-text mb-0 text-center">
+                        “Menjadi sekolah unggul yang berkarakter, berprestasi, dan berwawasan global serta 
+                        mampu menghasilkan generasi berintegritas dan siap menghadapi perkembangan zaman.”
                     </p>
                 </div>
             </div>
 
-            {{-- Card Misi --}}
+            {{-- Misi --}}
             <div class="col-lg-5">
-                <div class="card shadow visi-misi-card h-100">
-                    <h2 class="visi-misi-title mb-3 text-center">Misi SMAN 9 Bogor</h2>
-
-                    <ul class="misi-list">
-                        <li>Meningkatkan keimanan dan ketakwaan siswa.</li>
-                        <li>Menanamkan dan memperkuat karakter unggul.</li>
-                        <li>Meningkatkan prestasi akademik serta non-akademik.</li>
-                        <li>Mengoptimalkan pemanfaatan IPTEK dalam pembelajaran.</li>
-                        <li>Mengembangkan budaya sekolah yang sehat dan berwawasan lingkungan.</li>
+                <div class="card visi-misi-card shadow h-100">
+                    <h2 class="visi-misi-title mb-3 text-center">Misi SMA Sejahtera 1 Depok</h2>
+                    <ul class="visi-misi-list history-text mb-0">
+                        <li>Menyelenggarakan pendidikan yang berkualitas untuk mengembangkan potensi akademik maupun nonakademik siswa.</li>
+                        <li>Membentuk karakter siswa yang berakhlak mulia, disiplin, bertanggung jawab, dan memiliki kepedulian sosial.</li>
+                        <li>Mengintegrasikan teknologi dalam proses pembelajaran guna meningkatkan kompetensi peserta didik di era digital.</li>
+                        <li>Menciptakan lingkungan sekolah yang aman, nyaman, dan kondusif bagi kegiatan belajar mengajar.</li>
+                        <li>Mengembangkan budaya prestasi melalui kegiatan intra dan ekstrakurikuler yang terarah dan berkelanjutan.</li>
+                        <li>Menjalin kemitraan dengan masyarakat, dunia usaha, dan institusi pendidikan untuk memperluas wawasan dan pengalaman siswa.</li>
                     </ul>
                 </div>
             </div>

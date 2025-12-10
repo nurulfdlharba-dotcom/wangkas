@@ -1,45 +1,102 @@
 <x-layouts.homepage title="Beranda Sekolah">
 
-    <!-- <div class="hero">
-        <div class="text-center">
-            <h1 class="fw-bold">Selamat Datang di Website Resmi SMK Contoh Negeri 1</h1>
-            <p class="fs-5">Sekolah Unggul, Berkarakter, dan Berprestasi</p>
+    <style>
+        .section-title {
+            font-weight: 700;
+            letter-spacing: .04em;
+        }
+
+        .info-card {
+            border-radius: 16px;
+            transition: all .25s ease;
+            border: none;
+        }
+
+        .info-card .card-icon {
+            font-size: 2.4rem;
+            margin-bottom: .75rem;
+        }
+
+        .info-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+        }
+
+        .info-card .btn {
+            border-radius: 999px;
+            padding-inline: 1.5rem;
+        }
+    </style>
+
+    <div class="container py-5">
+
+        {{-- Judul --}}
+        <div class="text-center mb-5">
+            <h2 class="section-title text-white mb-2">
+                Informasi Sekolah
+            </h2>
+            <p class="mb-0 text-white">
+                Kenali profil, sejarah, dan kontak resmi sekolah melalui menu di bawah ini.
+            </p>
         </div>
-    </div> -->
 
-    <div class="container my-5">
-        <h2 class="text-center mb-4 text-white">Informasi Sekolah</h2>
+        {{-- 3 Kartu utama --}}
+        <div class="row row-cols-1 row-cols-md-3 g-4">
 
-        <div class="row text-center">
-            <div class="col-md-4 mb-3">
-                <div class="card shadow">
-                    <div class="card-body">
-                        <h3>Biodata</h3>
-                        <p>Informasi lengkap mengenai profil sekolah.</p>
-                        <a href="/biodata" class="btn btn-primary">Buka</a>
+            {{-- Biodata --}}
+            <div class="col">
+                <div class="card info-card h-100 shadow">
+                    <div class="card-body text-center py-4">
+                        <div class="card-icon text-primary">
+                            <i class="bi bi-mortarboard-fill"></i>
+                        </div>
+                        <h4 class="fw-semibold mb-2">Biodata</h4>
+                        <p class="text-muted mb-4">
+                            Informasi lengkap mengenai profil dan identitas sekolah.
+                        </p>
+                        <a href="{{ route('biodata') }}" class="btn btn-primary">
+                            Lihat Biodata
+                        </a>
                     </div>
                 </div>
             </div>
 
-            <div class="col-md-4 mb-3">
-                <div class="card shadow">
-                    <div class="card-body">
-                        <h3>Sejarah</h3>
-                        <p>Sejarah berdirinya sekolah dari awal hingga kini.</p>
-                        <a href="/sejarah" class="btn btn-primary">Buka</a>
+            {{-- Sejarah --}}
+            <div class="col">
+                <div class="card info-card h-100 shadow">
+                    <div class="card-body text-center py-4">
+                        <div class="card-icon text-primary">
+                            <i class="bi bi-hourglass-split"></i>
+                        </div>
+                        <h4 class="fw-semibold mb-2">Sejarah</h4>
+                        <p class="text-muted mb-4">
+                            Perjalanan berdirinya sekolah dari masa ke masa hingga sekarang.
+                        </p>
+                        <a href="{{ route('sejarah') }}" class="btn btn-primary">
+                            Lihat Sejarah
+                        </a>
                     </div>
                 </div>
             </div>
 
-            <div class="col-md-4 mb-3">
-                <div class="card shadow">
-                    <div class="card-body">
-                        <h3>Kontak</h3>
-                        <p>Alamat & nomor telepon sekolah.</p>
-                        <a href="/contact" class="btn btn-primary">Buka</a>
+            {{-- Kontak --}}
+            <div class="col">
+                <div class="card info-card h-100 shadow">
+                    <div class="card-body text-center py-4">
+                        <div class="card-icon text-primary">
+                            <i class="bi bi-telephone-forward-fill"></i>
+                        </div>
+                        <h4 class="fw-semibold mb-2">Kontak</h4>
+                        <p class="text-muted mb-4">
+                            Alamat, nomor telepon, dan email resmi sekolah.
+                        </p>
+                        <a href="{{ route('contact') }}" class="btn btn-primary">
+                            Hubungi Kami
+                        </a>
                     </div>
                 </div>
             </div>
+
         </div>
     </div>
 
